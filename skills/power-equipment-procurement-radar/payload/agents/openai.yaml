@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "电力设备招采商机雷达"
+display_name_en: "Power Equipment Procurement Radar"
+short_description: "发现电力设备线索并按原文核验"
+description: "查询电力设备招采公告，区分设备供货、安装工程及运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $power-equipment-procurement-radar 查找电力设备招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天电力设备采购公告，先看第1页。"
+  - "查江苏电力设备项目，区分设备供货、安装工程和运维。"
+  - "分析近6个月电力设备采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide power equipment procurement notices from the past 30 days, starting with page one."
+  - "Find power equipment projects in Jiangsu, distinguishing equipment supply, installation and maintenance."
+  - "Analyze the regional distribution of power equipment procurement notices over six months, stating sample limits."
+interface:
+  display_name: "电力设备招采商机雷达"
+  short_description: "发现电力设备线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $power-equipment-procurement-radar 查找电力设备招采线索。"
